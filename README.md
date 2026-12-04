@@ -1,5 +1,9 @@
 # react-native-snap-carousel
 
+> **Fork with the ViewPropTypes fix (works on React Native 0.74+):** install from GitHub with
+> `npm install github:Neelesh-FS-Dev/react-native-snap-carousel` (or `yarn add github:Neelesh-FS-Dev/react-native-snap-carousel`).
+> Upstream PR: https://github.com/meliorence/react-native-snap-carousel/pull/1057
+
 ![platforms](https://img.shields.io/badge/platforms-Android%20%7C%20iOS-brightgreen.svg?style=flat-square&colorB=191A17)
 [![npm](https://img.shields.io/npm/v/react-native-snap-carousel.svg?style=flat-square)](https://www.npmjs.com/package/react-native-snap-carousel)
 [![npm](https://img.shields.io/npm/dm/react-native-snap-carousel.svg?style=flat-square&colorB=007ec6)](https://www.npmjs.com/package/react-native-snap-carousel)
